@@ -1,5 +1,7 @@
 # hermes-telegram-always-rich
 
+**Язык / Language:** [Русский](#hermes-telegram-always-rich) · [English](#english)
+
 User-плагин для [Hermes Agent](https://github.com/NousResearch/hermes-agent): все финальные ответы в Telegram уходят через нативный rich-эндпоинт, а не только «спецслучаи».
 
 ## Зачем
