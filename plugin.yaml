@@ -1,0 +1,4 @@
+name: telegram-always-rich
+version: 1.1.1
+description: "Sends every non-blank Telegram reply via the native rich endpoint (sendRichMessage), not just tables/task lists/<details>/math; bundled safety guards (CJK, details+math, 32K cap) and MarkdownV2 for edit-bound previews unchanged."
+requires_env: []
